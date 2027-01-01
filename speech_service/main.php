@@ -1,7 +1,15 @@
 <?php
 ob_start();
 
- $apiKey = getenv('YANDEX_CLOUD_API_KEY'); # Укажите API-ключ.
+// Подключаем автозагрузку Composer (включает phpdotenv)
+require_once __DIR__ . '/vendor/autoload.php';
+
+// Загружаем переменные из .env файла
+$dotenv = Dotenv\Dotenv::createImmutable(__DIR__);
+$dotenv->load();
+
+// Теперь API-ключ берётся из окружения
+$apiKey = getenv('YANDEX_CLOUD_API_KEY');
 
 $yandexURL = "https://tts.api.cloud.yandex.net/speech/v1/tts:synthesize";
 $headers = ['Authorization: Api-Key ' . $apiKey];
