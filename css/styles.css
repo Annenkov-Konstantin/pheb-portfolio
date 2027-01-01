@@ -1060,6 +1060,9 @@ ul.contact-container {
   .ps-lg-5 {
     padding-left: 0 !important;
   }
+  .flex-wrap {
+    justify-content: center;
+  }
 }
 
 @media (max-width: 768px) {
