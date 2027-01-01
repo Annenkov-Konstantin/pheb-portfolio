@@ -347,6 +347,13 @@ div.col-lg-7.col-md-12.text-start.ps-lg-5 {
   line-height: 1.2;
 }
 
+.seeking-note {
+  padding: 1rem 1.25rem;
+  border-left: 4px solid #f5a623;
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 0.5rem;
+}
+
 /* ============================================
    ПОРТФОЛИО
    ============================================ */

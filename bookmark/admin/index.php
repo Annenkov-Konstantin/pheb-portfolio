@@ -1,0 +1,37 @@
+<?php session_start(); $title="Вход для администратора"; require_once "header.php";?>
+<!-- Navigation-->
+<nav  id="mainNav" class="navbar navbar-expand-lg bg-secondary text-uppercase fixed-top">
+    <div class="container">
+        <a class="navbar-brand entrance-for-autherized" href="#page-top" title="Вход для администратора"><h1><i class="fa-solid fa-key"></i></h1></a>
+        <button class="navbar-toggler text-uppercase font-weight-bold bg-primary text-white rounded" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+            Меню
+            <i class="fas fa-bars"></i>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarResponsive">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item mx-0 mx-lg-1"><a class="nav-link py-3 px-0 px-lg-3 rounded" href="../index.php" title="На страницу авторизации пользователей"><h1><i class="fa-solid fa-user-tie"></i></h1></a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+<section class="page-section_4" id="ServiceOfBookmarks">
+    <div class="serviceOfBookmarksEntrancePage">
+        <!-- Contact Section Heading-->
+        <h2 class="page-section-heading text-center text-uppercase text-secondary entrance-for-autherized mb-0">Панель администрирования</h2>
+        <!-- Icon Divider-->
+        <div class="divider-custom">
+            <div class="divider-custom-line"></div>
+            <div class="divider-custom-icon"><i class="fa-solid fa-user-lock"></i></div>
+            <div class="divider-custom-line"></div>
+        </div>
+        <!-- Contact Section Form-->
+        <div class="wrapper content">
+                <?php
+                   ShowLogin();
+                ?>
+        </div>   
+	</div>
+</section>
+        <?php require_once "footer.php"; ?>
+
+

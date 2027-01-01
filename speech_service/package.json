@@ -1,0 +1,25 @@
+{
+  "dependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^4.17.21",
+    "body-parser": "^1.20.2",
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "puppeteer": "^22.9.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.5"
+  },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "name": "diploma",
+  "description": "Библиотека для интеграции с сервисом речевых технологий [\"Yandex SpeechKit\"](https://cloud.yandex.ru/services/speechkit)",
+  "version": "1.0.0",
+  "main": "pupp.js",
+  "directories": {
+    "lib": "lib"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
