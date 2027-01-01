@@ -25,11 +25,13 @@ jobs:
           protocol: ftp
           local-dir: ./
           server-dir: /www/pheb.ru/
-          dangerous-clean-slate: true
+          log-level: verbose
           exclude: |
             **/.git*
             **/.github/**
             **/node_modules/**
+            **/vendor/**/tests/**
+            **/vendor/**/docs/**
             package.json
             package-lock.json
             README.md
