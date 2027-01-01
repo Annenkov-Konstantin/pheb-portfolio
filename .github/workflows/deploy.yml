@@ -12,6 +12,10 @@ jobs:
       - name: Checkout code
         uses: actions/checkout@v4
 
+      - name: Install PHP dependencies (speech_service)
+        working-directory: speech_service
+        run: composer install --no-dev --optimize-autoloader --no-interaction
+
       - name: Upload site via FTP
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
@@ -29,5 +33,3 @@ jobs:
             package.json
             package-lock.json
             README.md
-            .gitlab-ci.yml
-            deploy.yml

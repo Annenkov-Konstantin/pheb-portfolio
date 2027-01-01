@@ -1,37 +1,13 @@
 <?php
 ob_start();
 
-// ОТЛАДКА 1: Проверяем, существует ли файл .env
-$envFile = __DIR__ . '/.env';
-if (!file_exists($envFile)) {
-	die("ERROR: Файл .env не найден по пути: " . $envFile);
-}
+require_once __DIR__ . '/vendor/autoload.php';
 
-// ОТЛАДКА 2: Проверяем, существует ли vendor/autoload.php
-$vendorFile = __DIR__ . '/vendor/autoload.php';
-if (!file_exists($vendorFile)) {
-	die("ERROR: Файл vendor/autoload.php не найден по пути: " . $vendorFile);
-}
-
-// Подключаем автозагрузку Composer
-require_once $vendorFile;
-
-// ОТЛАДКА 3: Проверяем, загружается ли класс Dotenv
-if (!class_exists('Dotenv\Dotenv')) {
-	die("ERROR: Класс Dotenv\Dotenv не найден. Убедитесь, что phpdotenv установлен.");
-}
-
-// Загружаем переменные из .env
 $dotenv = Dotenv\Dotenv::createImmutable(__DIR__);
 $dotenv->load();
 
-// ОТЛАДКА 4: Проверяем, читается ли ключ
 $apiKey = $_ENV['YANDEX_CLOUD_API_KEY'] ?? getenv('YANDEX_CLOUD_API_KEY');
-if (!$apiKey) {
-	die("ERROR: API-ключ не найден в переменных окружения после загрузки .env");
-}
 
-// Если дошли сюда — всё ок, продолжаем обычный код
 $yandexURL = "https://tts.api.cloud.yandex.net/speech/v1/tts:synthesize";
 $headers = ['Authorization: Api-Key ' . $apiKey];
 
